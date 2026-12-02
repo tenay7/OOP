@@ -6,9 +6,9 @@ struct LogSettings {
   bool programInfo = true;
   bool gameInfo = true;
   bool programError = true;
-  bool gameError = true; 
+  bool gameError = true;
 
-  bool mirrorToConsole = true; // обратная связь
+  bool mirrorToConsole = true;  // обратная связь
 };
 
 #endif  // LOG_SETTINGS_HPP
