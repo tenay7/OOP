@@ -35,7 +35,8 @@ class RandomLevelGenerator : public ILevelGenerator {
 
     // Заводы ставим до спавна роботов: их клетки непроходимы
     game.factories().emplace_back(1, 1, 5);
-    game.factories().back().setEnemyStatPercent(game.difficulty().enemyStatPercent);
+    game.factories().back().setEnemyStatPercent(
+        game.difficulty().enemyStatPercent);
     for (auto& factory : game.factories()) {
       factory.placeOnField(game.field());
     }
